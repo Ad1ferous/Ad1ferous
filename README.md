@@ -1,5 +1,7 @@
 ### Business Analyst — Process & Requirements | Pharma / Life Sciences & E-commerce background | Applied AI
 
+**Portfolio:** https://ad1ferous.github.io
+
 I translate business needs into requirements, BPMN 2.0 process models, user stories and acceptance criteria, and measure effects in money and KPIs.
 
 Background: 7.5 years of process engineering and quality/compliance in GMP-regulated pharmaceutical manufacturing (computerized system validation, LIMS/PEMS superuser) and 3 years of IT business analysis in e-commerce logistics and retail IT. MSc in Applied AI in progress.
