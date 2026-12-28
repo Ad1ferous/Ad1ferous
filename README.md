@@ -17,18 +17,22 @@ Selected outcomes: prevented ~RUB 51.8M in annual EBITDA losses; cut manual oper
 
 #### Team projects
 
-Repositories are owned by teammates; my contribution:
+**Fraud-detection service with explainable AI (XAI) and an LLM explanation layer** — ML/MLOps coursework, team of four.
+I initiated the project and completed the first pass through the staged assignments across all four roles: architecture and API contracts, data and model training, model testing with XAI and LLM integration, monitoring and documentation. Teammates joined later and carried the project forward.
+Scope: educational prototype on synthetic data, not a production service.
+- My initial version: [Fraud_Detection_with-XAI_and_LLM](https://github.com/Ad1ferous/Fraud_Detection_with-XAI_and_LLM) (archived)
+- Maintained team continuation: [SamDerden/Fraud_Detection_with-XAI_and_LLM](https://github.com/SamDerden/Fraud_Detection_with-XAI_and_LLM)
 
-- **Speech sentiment service for Telegram voice messages** — selected the speech-recognition model and implemented server-side ASR; participated in dataset selection; performed EDA; tested the final product end-to-end.
-- **Regional career-guidance platform for school students** — UX research and systems analysis in a cross-functional product team.
-- **Fraud-detection service with XAI and an LLM explanation layer** — team ML/MLOps coursework.
-- **Multi-class prediction of cirrhosis outcomes** — team ML coursework.
+**Speech sentiment service for Telegram voice messages** — NLP coursework.
+Selected the speech-recognition model and implemented server-side speech recognition; participated in dataset selection; performed exploratory data analysis; tested the final product end-to-end. Repository owned by a teammate; link on request.
+
+**Regional career-guidance platform for school students** — cross-functional product team.
+UX research and systems analysis. Repository owned by a teammate; link on request.
 
 #### Other repositories
 
 - `python-oop-fitness-tracker`, `django-blog` — guided coursework (Yandex Practicum), Python and Django fundamentals.
 - `ml_retrain_hw`, `-ml-monitoring-hw` — coursework on automated retraining, AutoML and A/B testing, and on model monitoring and risk management. Currently under review.
-- `Fraud_Detection_with-XAI_and_LLM` — archived original coursework version; the maintained continuation is linked in the repository description.
 
 #### Note
 
