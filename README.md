@@ -1,4 +1,4 @@
-### Business Analyst — Process & Requirements | Pharma / Life Sciences | Applied AI
+### Business Analyst — Process & Requirements | Pharma / Life Sciences & E-commerce background | Applied AI
 
 I translate business needs into requirements, BPMN 2.0 process models, user stories and acceptance criteria, and measure effects in money and KPIs.
 
